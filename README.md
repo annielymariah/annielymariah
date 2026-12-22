@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:annielyms.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1E5BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;<a href="https://linkedin.com/in/annielymariah"><img src="https://img.shields.io/badge/LinkedIn-1E5BFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;<a href="https://instagram.com/annielymariah/"><img src="https://img.shields.io/badge/Instagram-1E5BFF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="mailto:annielyms.dev@gmail.com"><img src="https://img.shields.io/badge/Email-1E5BFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>&nbsp;<a href="https://linkedin.com/in/annielymariah"><img src="https://img.shields.io/badge/LinkedIn-1E5BFF?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzek0zOS4xNyAxMDdIMjEuMDZWNDguNzNoMTguMTF6bS05LTY2LjIxYTEwLjUgMTAuNSAwIDExMTAuNDktMTAuNSAxMC41IDEwLjUgMCAwMS0xMC41NCAxMC40OHpNMTA3IDEwN0g4OC44OVY3OC42NWMwLTYuNzUtLjEyLTE1LjQ0LTkuNDEtMTUuNDRzLTEwLjg3IDcuMzYtMTAuODcgMTVWMTA3SDUwLjUzVjQ4LjczaDE3LjM2djhoLjI0YzIuNDItNC41OCA4LjMyLTkuNDEgMTcuMTMtOS40MUMxMDMuNiA0Ny4yOCAxMDcgNTkuMzUgMTA3IDc1eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>&nbsp;<a href="https://instagram.com/annielymariah/"><img src="https://img.shields.io/badge/Instagram-1E5BFF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
 <p align="center">
@@ -33,49 +33,34 @@
       <h4>▸ Programming languages</h4>
       <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=1E5BFF" alt="JavaScript">
       <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=1E5BFF" alt="TypeScript">
-      <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=1E5BFF" alt="C">
-      <img src="https://img.shields.io/badge/C%2B%2B-000000?style=flat-square&logo=cplusplus&logoColor=1E5BFF" alt="C++">
-      <img src="https://img.shields.io/badge/SQL-000000?style=flat-square" alt="SQL">
+      <img src="https://custom-icon-badges.demolab.com/badge/SQL-000000?style=flat-square&logo=database&logoColor=1E5BFF" alt="SQL">
       <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=1E5BFF" alt="HTML5">
       <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css&logoColor=1E5BFF" alt="CSS3">
       <h4>▸ Frameworks &amp; libraries</h4>
       <img src="https://img.shields.io/badge/React-1E5BFF?style=flat-square&logo=react&logoColor=white" alt="React">
       <img src="https://img.shields.io/badge/Next.js-1E5BFF?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-      <img src="https://img.shields.io/badge/Svelte-1E5BFF?style=flat-square&logo=svelte&logoColor=white" alt="Svelte">
-      <img src="https://img.shields.io/badge/SvelteKit-1E5BFF?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit">
       <img src="https://img.shields.io/badge/Node.js-1E5BFF?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-      <img src="https://img.shields.io/badge/Deno-1E5BFF?style=flat-square&logo=deno&logoColor=white" alt="Deno">
       <img src="https://img.shields.io/badge/NestJS-1E5BFF?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
       <img src="https://img.shields.io/badge/Express-1E5BFF?style=flat-square&logo=express&logoColor=white" alt="Express">
-      <img src="https://img.shields.io/badge/Hono-1E5BFF?style=flat-square&logo=hono&logoColor=white" alt="Hono">
       <img src="https://img.shields.io/badge/Vite-1E5BFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
       <img src="https://img.shields.io/badge/React_Router-1E5BFF?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
-      <img src="https://img.shields.io/badge/TanStack_Query-1E5BFF?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack Query">
       <img src="https://img.shields.io/badge/Styled_Components-1E5BFF?style=flat-square&logo=styledcomponents&logoColor=white" alt="Styled Components">
+      <img src="https://img.shields.io/badge/Tailwind_CSS-1E5BFF?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
       <img src="https://img.shields.io/badge/React_Hook_Form-1E5BFF?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form">
       <img src="https://img.shields.io/badge/Axios-1E5BFF?style=flat-square&logo=axios&logoColor=white" alt="Axios">
       <img src="https://img.shields.io/badge/Zod-1E5BFF?style=flat-square&logo=zod&logoColor=white" alt="Zod">
       <img src="https://img.shields.io/badge/Joi-1E5BFF?style=flat-square" alt="Joi">
       <h4>▸ Databases &amp; data tools</h4>
       <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=1E5BFF" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=1E5BFF" alt="Redis">
-      <img src="https://img.shields.io/badge/EdgeDB-000000?style=flat-square" alt="EdgeDB">
-      <img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=1E5BFF" alt="Supabase">
       <img src="https://img.shields.io/badge/Neon-000000?style=flat-square&logo=neon&logoColor=1E5BFF" alt="Neon">
-      <img src="https://img.shields.io/badge/Drizzle-000000?style=flat-square&logo=drizzle&logoColor=1E5BFF" alt="Drizzle">
       <img src="https://img.shields.io/badge/TypeORM-000000?style=flat-square&logo=typeorm&logoColor=1E5BFF" alt="TypeORM">
-      <img src="https://img.shields.io/badge/Knex-000000?style=flat-square" alt="Knex">
     </td>
     <td width="50%" valign="top" align="center">
       <h3>Tools &amp; quality</h3>
       <h4>▸ Testing &amp; components</h4>
       <img src="https://img.shields.io/badge/Jest-000000?style=flat-square&logo=jest&logoColor=1E5BFF" alt="Jest">
       <img src="https://img.shields.io/badge/Vitest-000000?style=flat-square&logo=vitest&logoColor=1E5BFF" alt="Vitest">
-      <img src="https://img.shields.io/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=1E5BFF" alt="Playwright">
-      <img src="https://img.shields.io/badge/Cypress-000000?style=flat-square&logo=cypress&logoColor=1E5BFF" alt="Cypress">
-      <img src="https://img.shields.io/badge/React_Testing_Library-000000?style=flat-square&logo=testinglibrary&logoColor=1E5BFF" alt="React Testing Library">
-      <img src="https://img.shields.io/badge/Puppeteer-000000?style=flat-square&logo=puppeteer&logoColor=1E5BFF" alt="Puppeteer">
-      <img src="https://img.shields.io/badge/Storybook-000000?style=flat-square&logo=storybook&logoColor=1E5BFF" alt="Storybook">
+      <img src="https://custom-icon-badges.demolab.com/badge/Playwright-000000?style=flat-square&logo=playwright&logoColor=1E5BFF" alt="Playwright">
       <h4>▸ Development workflow</h4>
       <img src="https://img.shields.io/badge/Git-1E5BFF?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/GitHub-1E5BFF?style=flat-square&logo=github&logoColor=white" alt="GitHub">
@@ -83,7 +68,6 @@
       <img src="https://img.shields.io/badge/Docker-1E5BFF?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/Postman-1E5BFF?style=flat-square&logo=postman&logoColor=white" alt="Postman">
       <h4>▸ Cloud &amp; deployment</h4>
-      <img src="https://img.shields.io/badge/Amazon_EC2-000000?style=flat-square&logo=amazonec2&logoColor=1E5BFF" alt="Amazon EC2">
       <img src="https://img.shields.io/badge/DigitalOcean-000000?style=flat-square&logo=digitalocean&logoColor=1E5BFF" alt="DigitalOcean">
       <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=1E5BFF" alt="Render">
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=1E5BFF" alt="Vercel">
