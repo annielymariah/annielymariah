@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=1E5BFF&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+Developer+%7C+Software+Engineer;TypeScript+%E2%80%A2+Node.js+%E2%80%A2+React;Building+complete+web+systems" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=1E5BFF&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+Developer;Building+complete+web+systems" alt="Typing SVG">
 </p>
 
 <p align="center">
